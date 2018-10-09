@@ -8,12 +8,12 @@ The miniconda installer can be downloaded from
 https://conda.io/miniconda.html ,
 where also the installation instructions are provided.
 
-Once miniconda is installed, for example in /myanaconda, we need to install a few dependencies. We
-$ /myanaconda/bin/conda install -c conda-forge shapely=1.5 matplotlib=1.4 basemap=1.0 netcdf4=1.2 proj4=4.9
+Once miniconda is installed, for example in /myminiconda, we need to install a few dependencies. We can accomplish this with the command
+$ /myminiconda/bin/conda install -c conda-forge shapely=1.5 matplotlib=1.4 basemap=1.0 netcdf4=1.2 proj4=4.9
 The code has been tested using the specific package versions listed in the command line above.
 Assuming that we unzipped alphaBetaLab in /home/myuser/src/alphaBetaLab, we can verify that the dependencies are correctly installed with these commands:
-$ cd /home/myuser/src/alphaBetaLab/alphaBetaLab; /myanaconda/bin/python -m unittest test.testAbIntegrity
+$ cd /home/myuser/src/alphaBetaLab/alphaBetaLab; /myminiconda/bin/python -m unittest test.testAbIntegrity
 The test should run for some time, and if the setup of python is correct the final line of the standard output should be “OK”. Now we are ready to install alphaBetaLab:
-$ cd /home/myuser/src/alphaBetaLab/; /myanaconda/bin/python setup.py install
+$ cd /home/myuser/src/alphaBetaLab/; /myminiconda/bin/python setup.py install
 For the interested user, the command to launch all the unittest is:
-$ cd /home/myuser/src/alphaBetaLab/; /myanaconda/bin/python -m unittest discover -s test -p test*.py
+$ cd /home/myuser/src/alphaBetaLab/; /myminiconda/bin/python -m unittest discover -s test -p test*.py
