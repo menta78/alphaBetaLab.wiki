@@ -1,6 +1,10 @@
 It is possible to download the source code of alphaBetaLab version 1.0.0 form the site https://github.com/menta78/alphaBetaLab/releases.
 
-To run the case study, it is necessary to install alphaBetaLab in python2.7. The easiest way to accomplish this is using anaconda, a custom installation of python, independent from the one installed in the operating system, with many preinstalled scientific packages.
+
+To run alphaBetaLab, it is necessary to install it in python2.7 as a library. The easiest way to accomplish this is using anaconda, a custom installation of python, independent from the one installed in the operating system, with many preinstalled scientific packages.
+
+The installation process illustrated below has been tested on Linux Ubuntu and Linux CentOS. It should work in any unix-like OS supported by anaconda, like macOS. In Windows, the same installation process can work if the OS has the Windows Subsystem for Linux (WSL, https://docs.microsoft.com/en-us/windows/wsl/about) i
+
 Anaconda installer can be downloaded from
 https://www.anaconda.com/download/#linux .
 Once anaconda is installed, for example in /myanaconda, we need to install a few dependencies:
