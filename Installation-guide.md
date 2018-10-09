@@ -10,7 +10,7 @@ where also the installation instructions are provided.
 
 Once miniconda is installed, for example in /myminiconda, we need to install a few dependencies. We can accomplish this with the command
 
-*$ /myminiconda/bin/conda install -c conda-forge shapely=1.5 matplotlib=1.4 basemap=1.0 netcdf4=1.2 proj4=4.9 scipy* .
+*$ /myminiconda/bin/conda install -c conda-forge shapely=1.5 matplotlib=1.4 matplotlib=1.5.1 basemap=1.0.7 netcdf4=1.2 numpy=1.11 scipy=0.17* .
 
 Assuming that we unzipped alphaBetaLab in /home/myuser/src/alphaBetaLab, we can verify that the dependencies are correctly installed with these commands:
 
