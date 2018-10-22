@@ -7,13 +7,23 @@ b) the unresolved features located upstream of A, and projecting their shadow on
 (Shadow Effect, SE). For the estimation of SE,
 an upstream polygon A' is defined for each
 cell/spectral component, as the intersection between the joint cells neighboring A
-(cells B, C and D in figure \ref{fig:UOST}ab), and the flux upstream of A.
+(cells B, C and D in figure Figure 1ab), and the flux upstream of A.
 For each cell or upstream polygon, and for each spectral component,
 two different transparency coefficients are estimated.
-1) The overall transparency coefficient $$\alpha$$; and
-2) a layout-dependent transparency $\beta$, defined as the average transparency
+1) The overall transparency coefficient α, computed from the ratio 
+between the cross section of the obstacles and the one of the cell containing them; and
+2) a layout-dependent transparency β, defined as the average transparency
 of cell sections starting from the cell upstream side.
 
 ![alphaBetaLocShadowComputation.png](https://raw.githubusercontent.com/wiki/menta78/alphaBetaLab/fig/alphaBetaLocShadowComputation.png)
+*a: a square cell (A) and its upstream polygon
+(A', delimited by blue line, in light blue color) for a spectral
+component propagating with group velocity c<sub>g</sub>.
+The joint BCD polygon represents the neighborhood polygon.
+b: same as a, but for a triangular mesh (the hexagons approximate the median dual cells).
+c: Computation of α and β for a square cell,
+and a spectral component propagating along the x axis.
+d: Like c, but for a hexagonal cell and for a tilted spectral component.
+In panel d he gray squares represent unresolved obstacles.
+*
 
-The source term can be expressed as:
