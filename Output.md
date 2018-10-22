@@ -12,4 +12,6 @@ A line indicating the size of the cell in km along each direction.
 
 The matrix of α for each spectral component. Each row (line) is a frequency, each column is a direction. Currently all the rows will result equal, because alphaBetaLab supports only transparency coefficients changing with directions.
 
-The matrix of β for each spectral component. Each row (line) is a frequency, each column is a direction. Currently all the rows will result equal, because alphaBetaLab supports only only transparency coefficients changing with directions.
+The matrix of β for each spectral component. Each row (line) is a frequency, each column is a direction. Currently all the rows will result equal, because alphaBetaLab supports only only transparency coefficients changing with directions. 
+
+Examples of such files can be found in the examples directory in the repository.
