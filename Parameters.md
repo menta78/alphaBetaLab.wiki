@@ -6,7 +6,7 @@ Note that for this command to work, class abOptions needs to be imported with th
 
 `from alphaBetaLab.abOptionManager import abOptions`
 
-In a parameter is not present in the abOptions object, the default value is used instead.
+If a parameter is not present in the abOptions object, the default value is used instead.
 
 ### List of parameters
 * **computationDirs**: to reduce the amount of computation, only a subset of directions (8 by default) are considered. The user can pass customized directions.
