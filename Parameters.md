@@ -1,8 +1,8 @@
 The algorithm parameters can be set by creating an abOptions object. For example with the command
-<myoptions = abOptions(parameter1=value1, parameter2=value2, ...)>
+`myoptions = abOptions(parameter1=value1, parameter2=value2, ...)`
 
 Note that for this command to work, class abOptions needs to be imported with the command
-<from alphaBetaLab.abOptionManager import abOptions>
+`from alphaBetaLab.abOptionManager import abOptions`
 
 In a parameter is not present in the abOptions object, the default value is used instead.
 
