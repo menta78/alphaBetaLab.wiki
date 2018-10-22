@@ -53,3 +53,7 @@ In cells intersecting large land bodies a parameterization of unresolved obstacl
 ### Long breakwaters
 If an unresolved breakwater intersects several consecutive cells, the approach implemented in abSingleCellAlphaEstimator and abSingleCellBetaEstimator, based on the estimation of the cross section of the obstacle in each single cell, is not enough. In such case, for example, abSingleCellAlphaEstimator would detect a total block only for spectral components normal to the breakwater, while if you consider all the cells crossed by the breakwater, the block should be total for all the spectral components propagating from one side of the breakwater to the other. Tackling this problem becomes important at high resolution. 
 A prototype of algorithm to deal with this problem is developed in module abLongBreakWaterLocAlphaAdjust. However, it was not applied in the case study analyzed by Mentaschi et al., 2018a, and will require further testing before being available for use. Moreover, it is unoptimized and not parallel.
+
+### Parallelization
+To attain better performances, alphaBetaLab is extensively parallelized using the python multiprocessing approach (https://docs.python.org/2/library/multiprocessing.html), that allows the dynamical allocation to worker-processes of tasks enqueued by an iterator. This kind of parallelization can be successfully employed in shared memory environments.
+
