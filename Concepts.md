@@ -1,14 +1,3 @@
-Unresolved bathymetric and coastal features, such as cliffs, shoals and small islands,
-are a major source of local error in spectral wave models.
-Their dissipating effects can be accumulated over long distances, and
-neglecting them can compromise the simulation skill on large portions of the domain.
-
-UOST comes as an approach to subscale-model the effects of such features.
-In addition to supporting virtually any type of mesh,
-UOST takes into account the directional/spatial layout
-of the unresolved features, which can improve the model skill
-with respect to the established propagation scheme-based approach.
-
 UOST relies on the hypothesis that any mesh can be considered as a set of polygons,
 called cells, and that the model estimates the average value of the unknowns
 in each cell.
