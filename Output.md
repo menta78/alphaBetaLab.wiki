@@ -1,0 +1,1 @@
+The output of alphaBetaLab is saved to a file format that can be read by the UOST source term of WW3.
