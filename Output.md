@@ -1,1 +1,1 @@
-The output of alphaBetaLab is saved to a file format that can be read by the UOST source term of WW3.
+The output of alphaBetaLab consists of the transparencies α and β computed for obstructed and shadowed cells, and of the cell size for each spectral direction. Such output is saved to a file format that can be read by the UOST source term of WW3.
