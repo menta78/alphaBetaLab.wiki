@@ -66,3 +66,6 @@ The output of the algorithms described in the previous sections consists of two 
 These coefficients should be saved to the configuration files that are input of the UOST source term in WW3. This is done by the class abWwiiiObstrFileSaver, in the homonym module. Method saveLocFile saves the coefficients for the LD component, method saveShdFile saves the coefficients for the SE component. Method saveFiles invokes in one command both the methods, saving both files.
 
 An explanation of the output file format is given [here](https://github.com/menta78/alphaBetaLab/wiki/Output).
+
+### Modelers’ commands
+Wave modelers should not stick directly with the modules/classes/algorithms described in the previous sections, but should invoke simple end-user functions with simple parameters, that accomplish all the requested activities, e.g. building the mesh, building the high-resolution matrix of alpha (for example loading the ETOPO1 bathymetry), passing the needed parameters with a abOptions object, and saving the results to the UOST configuration file. These end-user commands are implemented in the abEstimateAndSave module. Instructions and examples on how to create simple scripts that invoke such methods can be found [here](https://github.com/menta78/alphaBetaLab/wiki/Examples).
