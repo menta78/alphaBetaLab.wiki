@@ -21,8 +21,10 @@ cell/spectral component, as the intersection between the joint cells neighboring
 (cells B, C and D in figure \ref{fig:UOST}ab), and the flux upstream of A.
 For each cell or upstream polygon, and for each spectral component,
 two different transparency coefficients are estimated.
-1) The overall transparency coefficient $\alpha$; and
+1) The overall transparency coefficient $$\alpha$$; and
 2) a layout-dependent transparency $\beta$, defined as the average transparency
 of cell sections starting from the cell upstream side.
+
+
 
 The source term can be expressed as:
