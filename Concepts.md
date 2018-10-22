@@ -11,7 +11,7 @@ cell/spectral component, as the intersection between the joint cells neighboring
 For each cell or upstream polygon, and for each spectral component,
 two different transparency coefficients are estimated.
 1) The overall transparency coefficient α, computed from the ratio 
-between the cross section of the obstacles and the one of the cell containing them; and
+between the cross section of the obstacles and the one of the cell containing them (Figure 1cd); and
 2) a layout-dependent transparency β, defined as the average transparency
 of cell sections starting from the cell upstream side.
 
