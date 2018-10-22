@@ -1,3 +1,5 @@
+alphaBetaLab 1.0.0 comes as a python2.7 library, and can be used in any operating system fully supported by python (e.g. Linux, MacOSX, Windows). Given that running it on large domains can be expensive, it is preferable to use it on powerful workstations.
+
 It is possible to download the source code of alphaBetaLab version 1.0.0 form the site https://github.com/menta78/alphaBetaLab/releases.
 
 To run alphaBetaLab, it is necessary to install it in python2.7 as a library. The easiest way to accomplish this is using miniconda, a custom installation of python, independent from the one installed in the operating system.
