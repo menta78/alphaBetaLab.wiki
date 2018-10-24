@@ -99,8 +99,13 @@ The number of cores for running parallel is defined:
 
     nParWorker = 32
 
-The options object is instantiated, with an indication of the minimum size of the cells that should be considered:
+The options object is instantiated, with a parameter indicating the minimum size of the cells that should be considered:
 
     minSizeKm = 3
     opt = abOptions(minSizeKm=minSizeKm)
 
+Finally, the instruction to perform the computation and save the output is given:
+
+    abEstimateAndSaveTriangularEtopo1(dirs, freqs, gridname, triMeshSpec, etopoFilePath, outputDestDir, nParWorker)
+
+At the end of the elaboration, which may require some minutes, the output files obstructions_local.ww3.in and obstructions_shadow.ww3.in should be found in the directory ./output/ defined above.
