@@ -58,7 +58,7 @@ The final instruction launches the algorithm and saves the output files
 
     abEstimateAndSaveRegularEtopo1(dirs, freqs, gridname, regularGridSpec, etopoFilePath, outputDestDir, nParWorker, opt)
 
-To launch the elaboration the user should use the commands:
+To launch the elaboration the user should use the console commands:
 
     $ cd /alphaBetaLabGitRepo/examples/ww3/regularMesh/bathyAndObstructionsCaribbean/
     $ /myminiconda/bin/python obstFileBuilder.py 
@@ -115,7 +115,7 @@ Finally, the instruction to perform the computation and save the output is given
 
     abEstimateAndSaveTriangularEtopo1(dirs, freqs, gridname, triMeshSpec, etopoFilePath, outputDestDir, nParWorker)
 
-To launch the elaboration the user should use the commands:
+To launch the elaboration the user should use the console commands:
 
     $ cd /alphaBetaLabGitRepo/examples/ww3/triangularMesh/bathyAndObstructions/
     $ /myminiconda/bin/python obstFileBuilder.py 
