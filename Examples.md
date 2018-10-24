@@ -33,7 +33,7 @@ Then the spatial grid is defined:
 
 The bathymetry file path is defined:
 
-    etopoFilePath = '/home/lmentaschi/usr/WaveWatchIII/gridgen1.1/reference_data/etopo1.nc'
+    etopoFilePath = '/mypath/gridgen1.1/reference_data/etopo1.nc'
 
 The output directory is selected:
 
