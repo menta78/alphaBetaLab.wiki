@@ -58,6 +58,10 @@ The final instruction launches the algorithm and saves the output files
 
     abEstimateAndSaveRegularEtopo1(dirs, freqs, gridname, regularGridSpec, etopoFilePath, outputDestDir, nParWorker, opt)
 
+To launch the elaboration the user should use the commands:
+$ cd /alphaBetaLabGitRepo/examples/ww3/regularMesh/bathyAndObstructionsCaribbean/
+$ /myminiconda/bin/python obstFileBuilder.py 
+
 The elaboration of this example should take a few minutes on a 12-core workstation. At the end, the output files obstructions_local.g_glb150.in and obstructions_shadow.g_glb150.in should be found in the directory ./output/ defined above.
 
 A similar (slower) example can be found in /alphaBetaLabGitRepo/examples/ww3/regularMesh/bathyAndObstructionsGlobal/obstFileBuilder.py, that estimates the UOST parameters for the whole global domain.
@@ -107,5 +111,9 @@ The options object is instantiated, with a parameter indicating the minimum size
 Finally, the instruction to perform the computation and save the output is given:
 
     abEstimateAndSaveTriangularEtopo1(dirs, freqs, gridname, triMeshSpec, etopoFilePath, outputDestDir, nParWorker)
+
+To launch the elaboration the user should use the commands:
+$ cd /alphaBetaLabGitRepo/examples/ww3/triangularMesh/bathyAndObstructions/
+$ /myminiconda/bin/python obstFileBuilder.py 
 
 At the end of the elaboration, which may require some minutes, the output files obstructions_local.ww3.in and obstructions_shadow.ww3.in should be found in the directory ./output/ defined above.
