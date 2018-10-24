@@ -99,4 +99,8 @@ The number of cores for running parallel is defined:
 
     nParWorker = 32
 
-The options object is instantiated, with a 
+The options object is instantiated, with an indication of the minimum size of the cells that should be considered:
+
+    minSizeKm = 3
+    opt = abOptions(minSizeKm=minSizeKm)
+
