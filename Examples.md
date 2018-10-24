@@ -91,3 +91,12 @@ The path of the bathymetry file is set:
 
     etopoFilePath = '/mypath/gridgen1.1/reference_data/etopo1.nc'
 
+The output directory is assigned:
+
+    outputDestDir = './output/'
+
+The number of cores for running parallel is defined:
+
+    nParWorker = 32
+
+The options object is instantiated, with a 
