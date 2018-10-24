@@ -59,6 +59,7 @@ The final instruction launches the algorithm and saves the output files
     abEstimateAndSaveRegularEtopo1(dirs, freqs, gridname, regularGridSpec, etopoFilePath, outputDestDir, nParWorker, opt)
 
 To launch the elaboration the user should use the commands:
+
     $ cd /alphaBetaLabGitRepo/examples/ww3/regularMesh/bathyAndObstructionsCaribbean/
     $ /myminiconda/bin/python obstFileBuilder.py 
 
