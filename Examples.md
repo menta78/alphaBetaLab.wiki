@@ -39,14 +39,22 @@ The output directory is selected:
 
 The number of cores for parallelization is defined:
 
-    nParWorker = 12
+    nParWorker = 32
 
 In this example only the part of the domain on the Caribbean is considered. The limits of such subdomain are defined with the instructions
 
     llcrnr = [-100, 5]
     urcrnr = [-55, 30]
 
+where llcrnr is the low-left corner, urcrnr is the up-right corner.
 
+The options object with the subdomain is created. This step is optional: if no option is provided to the algorithm, the default parameters will be used on the whole domain.
+
+    opt = abOptions(llcrnr=llcrnr, urcrnr=urcrnr)
+
+The final instruction launches the algorithm and saves the output files
+
+    abEstimateAndSaveRegularEtopo1(dirs, freqs, gridname, regularGridSpec, etopoFilePath, outputDestDir, nParWorker, opt)
 
 
 
