@@ -8,11 +8,10 @@ The first line of such script imports the module numpy for vector computation:
 
 The subsequent 2 lines import the components of alphaBetaLab used in this example:
 
-`
-from alphaBetaLab.abOptionManager import abOptions
-
-from alphaBetaLab.abEstimateAndSave import abEstimateAndSaveRegularEtopo1, regularGridSpecWW3
-`
+    `
+    from alphaBetaLab.abOptionManager import abOptions
+    from alphaBetaLab.abEstimateAndSave import abEstimateAndSaveRegularEtopo1, regularGridSpecWW3
+    `
 
 Follows the definition of the spectral mesh:
 
