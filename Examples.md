@@ -69,6 +69,8 @@ The elaboration of this example should take a few minutes on a 12-core workstati
 
 A similar (slower) example can be found in /alphaBetaLabGitRepo/examples/ww3/regularMesh/bathyAndObstructionsGlobal/obstFileBuilder.py, that estimates the UOST parameters for the whole global domain.
 
+An example script to run WW3 (version 6.x) with UOST using the obstruction files created above is available in /alphaBetaLabGitRepo/examples/ww3/regularMesh/wwiiiRunCFSR .
+
 
 # Sample script for triangular meshes
 An example of script running alphaBetaLab on triangular meshes can be found in
@@ -123,3 +125,5 @@ To launch the elaboration the user should use the console commands:
 where /myminiconda/bin/python is the python instance where alphaBetaLab is installed (see the [installation guide](https://github.com/menta78/alphaBetaLab/wiki/Installation-guide)).
 
 At the end of the elaboration, which may require some minutes, the output files obstructions_local.ww3.in and obstructions_shadow.ww3.in should be found in the directory ./output/ defined above.
+
+An example script to run WW3 (version 6.x) with UOST using the obstruction files created above is available in /alphaBetaLabGitRepo/examples/ww3/triangularMesh/wwiiiRunCFSR .
