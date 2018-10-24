@@ -1,5 +1,5 @@
 # Sample script for regular grids
-An example of script running alphaBetaLab on regular meshes can be found in
+An example of script running alphaBetaLab on regular grids can be found in
 /alphaBetaLabGitRepo/examples/ww3/regularMesh/bathyAndObstructionsCaribbean/obstFileBuilder.py
 
 From a global domain, this example estimates the UOST parameters on a subdomain covering the Caribbean sea.
@@ -60,9 +60,15 @@ The final instruction launches the algorithm and saves the output files
 
 The elaboration of this example should take a few minutes on a 12-core workstation. At the end, the output files obstructions_local.g_glb150.in and obstructions_shadow.g_glb150.in should be found in the directory ./output/ defined above.
 
-A similar (slower) example can be found in /alphaBetaLabGitRepo/examples/ww3/regularMesh/bathyAndObstructionsGlobal/obstFileBuilder.py , that estimates the UOST parameters for the whole global domain.
+A similar (slower) example can be found in /alphaBetaLabGitRepo/examples/ww3/regularMesh/bathyAndObstructionsGlobal/obstFileBuilder.py, that estimates the UOST parameters for the whole global domain.
 
 
-# Sample script for triangular grids
-An example of script running alphaBetaLab on regular meshes can be found in
+# Sample script for triangular meshes
+An example of script running alphaBetaLab on triangular meshes can be found in
 /alphaBetaLabGitRepo/examples/ww3/triangularMesh/bathyAndObstructions/obstFileBuilder.py
+
+As for the previous example, the first lines are dedicated to importing into the script the needed components of alphaBetaLab and other libraries:
+
+    import numpy as np
+    from alphaBetaLab.abOptionManager import abOptions
+    from alphaBetaLab.abEstimateAndSave import triMeshSpecFromMshFile, abEstimateAndSaveTriangularEtopo1
