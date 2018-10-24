@@ -72,3 +72,18 @@ As for the previous example, the first lines are dedicated to importing into the
     import numpy as np
     from alphaBetaLab.abOptionManager import abOptions
     from alphaBetaLab.abEstimateAndSave import triMeshSpecFromMshFile, abEstimateAndSaveTriangularEtopo1
+
+The spectral grid is then defined
+
+    dirs = np.linspace(0, 2*np.pi, 25)
+    nfreq = 25
+    minfrq = .04118
+    frqfactor = 1.1
+    freqs = [minfrq*(frqfactor**i) for i in range(1,nfreq + 1)]
+
+The mesh is defined instantiating a triangular mesh object, which loads the specifications from a msh file:
+
+    gridname = 'ww3'
+    mshfile = 'med.msh'
+    triMeshSpec = triMeshSpecFromMshFile(mshfile)
+
