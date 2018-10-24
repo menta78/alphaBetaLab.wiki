@@ -2,6 +2,8 @@
 An example of script running alphaBetaLab on regular meshes can be found in
 /alphaBetaLabGitRepo/examples/ww3/regularMesh/bathyAndObstructionsCaribbean/obstFileBuilder.py
 
+From a global domain, this example estimates the UOST parameters on a subdomain covering the Caribbean sea.
+
 The first line of such script imports the module numpy for vector computation:
 
     import numpy as np
@@ -57,6 +59,8 @@ The final instruction launches the algorithm and saves the output files
     abEstimateAndSaveRegularEtopo1(dirs, freqs, gridname, regularGridSpec, etopoFilePath, outputDestDir, nParWorker, opt)
 
 The elaboration of this example should take a few minutes on a 12-core workstation. At the end, the output files obstructions_local.g_glb150.in and obstructions_shadow.g_glb150.in should be found in the directory ./output/ defined above.
+
+A similar (slower) example can be found in /alphaBetaLabGitRepo/examples/ww3/regularMesh/bathyAndObstructionsGlobal/obstFileBuilder.py , that estimates the UOST parameters for the whole global domain.
 
 
 # Sample script for triangular grids
