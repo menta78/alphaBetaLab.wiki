@@ -29,4 +29,25 @@ Then the spatial grid is defined:
             nx=240, ny=94,
             maskFilePath=maskFilePath)
 
+The bathymetry file path is defined:
+
+    etopoFilePath = '/home/lmentaschi/usr/WaveWatchIII/gridgen1.1/reference_data/etopo1.nc'
+
+The output directory is selected:
+
+    outputDestDir = './output/'
+
+The number of cores for parallelization is defined:
+
+    nParWorker = 12
+
+In this example only the part of the domain on the Caribbean is considered. The limits of such subdomain are defined with the instructions
+
+    llcrnr = [-100, 5]
+    urcrnr = [-55, 30]
+
+
+
+
+
 # Sample script for triangular grids
