@@ -63,6 +63,7 @@ To launch the elaboration the user should use the commands:
     $ cd /alphaBetaLabGitRepo/examples/ww3/regularMesh/bathyAndObstructionsCaribbean/
     $ /myminiconda/bin/python obstFileBuilder.py 
 
+where /myminiconda/bin/python is the python instance where alphaBetaLab is installed (see the [installation guide](https://github.com/menta78/alphaBetaLab/wiki/Installation-guide)).
 The elaboration of this example should take a few minutes on a 12-core workstation. At the end, the output files obstructions_local.g_glb150.in and obstructions_shadow.g_glb150.in should be found in the directory ./output/ defined above.
 
 A similar (slower) example can be found in /alphaBetaLabGitRepo/examples/ww3/regularMesh/bathyAndObstructionsGlobal/obstFileBuilder.py, that estimates the UOST parameters for the whole global domain.
