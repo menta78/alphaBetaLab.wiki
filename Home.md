@@ -5,6 +5,8 @@ alphaBetaLab comes as a python 2.7 library, and its use requires basic python sk
 Examples on how to set up such scripts can be found [here](https://github.com/menta78/alphaBetaLab/wiki/Examples).
 alphaBetaLab can run on Linux, macOS and Windows.
 
+UOST is currently supported in the wave model WAVEWATCH III.
+
 ### References
 Mentaschi, L., Pérez, J., Besio, G., Mendez, F. J., & Menendez, M. (2015). Parameterization of unresolved obstacles in wave modelling: A source term approach. Ocean Modelling, 96, 93-102.
 
