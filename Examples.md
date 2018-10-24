@@ -60,3 +60,5 @@ The elaboration of this example should take a few minutes on a 12-core workstati
 
 
 # Sample script for triangular grids
+An example of script running alphaBetaLab on regular meshes can be found in
+/alphaBetaLabGitRepo/examples/ww3/triangularMesh/bathyAndObstructions/obstFileBuilder.py
