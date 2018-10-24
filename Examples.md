@@ -87,3 +87,7 @@ The mesh is defined instantiating a triangular mesh object, which loads the spec
     mshfile = 'med.msh'
     triMeshSpec = triMeshSpecFromMshFile(mshfile)
 
+The path of the bathymetry file is set:
+
+    etopoFilePath = '/mypath/gridgen1.1/reference_data/etopo1.nc'
+
