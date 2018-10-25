@@ -113,6 +113,8 @@ The options object is instantiated, with a parameter indicating the minimum size
     minSizeKm = 3
     opt = abOptions(minSizeKm=minSizeKm)
 
+Such small cells are discarded in this example, as they would require too small a global time step to be adequately estimated in WW3, and their inclusion would slow down the computations of alphaBetaLab.
+
 Finally, the instruction to perform the computation and save the output is given:
 
     abEstimateAndSaveTriangularEtopo1(dirs, freqs, gridname, triMeshSpec, etopoFilePath, outputDestDir, nParWorker)
