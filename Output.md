@@ -2,7 +2,7 @@ The output of alphaBetaLab consists of the transparencies α and β computed for
 
 The character ‘$’ at the beginning of a row identifies comments.
 
-The first non-comment line indicates the number of involved cells (by LD or SE).
+The first non-comment line indicates the number of involved cells (by the local dissipation or the shadow effect).
 
 Then, cell-by-cell: 
 
