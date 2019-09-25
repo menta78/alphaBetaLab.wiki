@@ -12,7 +12,7 @@ where also the installation instructions are provided.
 
 Once miniconda is installed, for example in /myminiconda, we need to install a few dependencies. We can accomplish this with the command
 
-*$ /myminiconda/bin/conda install -c conda-forge shapely=1.6.4 matplotlib=3.1.1 basemap netcdf4=1.5.1.2 proj4=5.2.0 scipy=1.3.1
+*$ /myminiconda/bin/conda install -c conda-forge shapely=1.6.4 matplotlib=3.1.1 basemap netcdf4=1.5.1.2 proj4=5.2.0 scipy=1.3.1*
 
 Assuming that we unzipped alphaBetaLab in /home/myuser/src/alphaBetaLab, we can verify that the dependencies are correctly installed with these commands:
 
@@ -24,4 +24,4 @@ The test should run for some time, and if the setup of python is correct the fin
 
 For the interested reader, the command to launch all the tests is
 
-*$ cd /home/myuser/src/alphaBetaLab/; /myminiconda/bin/python -m unittest discover
+*$ cd /home/myuser/src/alphaBetaLab/; /myminiconda/bin/python -m unittest discover* .
