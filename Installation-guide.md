@@ -21,3 +21,7 @@ Assuming that we unzipped alphaBetaLab in /home/myuser/src/alphaBetaLab, we can 
 The test should run for some time, and if the setup of python is correct the final line of the standard output should be “OK”. Now we are ready to install alphaBetaLab:
 
 *$ cd /home/myuser/src/alphaBetaLab/; /myminiconda/bin/python setup.py install* .
+
+For the interested reader, the command to launch all the tests is
+
+*$ cd /home/myuser/src/alphaBetaLab/; /myminiconda/bin/python -m unittest discover
