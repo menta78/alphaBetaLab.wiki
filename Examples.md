@@ -77,6 +77,8 @@ An example script to run WW3 (version 6.x) with UOST using the obstruction files
 
 
 # Sample script for triangular meshes
+Before using alphaBetaLab to generate the alpha and beta coefficients on triangular meshes, you need to generate the msh file using a mesher, like polymesh, gmesh, OceanMesh2D or others.
+
 An example of script running alphaBetaLab on triangular meshes can be found in
 /alphaBetaLabGitRepo/examples/ww3/triangularMesh/bathyAndObstructions/obstFileBuilder.py
 
