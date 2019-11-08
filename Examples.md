@@ -1,5 +1,5 @@
 # Sample script for regular grids
-Before using alphaBetaLab to generate the alpha and beta coefficients on regular meshes, you need to generate the mesh configuration files with the GRIDGEN package.
+Before using alphaBetaLab to generate the alpha and beta coefficients on regular meshes for WW3, you need to generate the mesh configuration files with the GRIDGEN package.
 
 An example of script running alphaBetaLab on regular grids can be found in
 /alphaBetaLabGitRepo/examples/ww3/regularMesh/bathyAndObstructionsCaribbean/obstFileBuilder.py
