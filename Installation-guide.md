@@ -7,11 +7,11 @@ To run alphaBetaLab, it is necessary to install it in python3 as a library. The 
 The installation process illustrated below has been tested on Linux Ubuntu and Linux CentOS. It should work in any unix-like OS supported by miniconda, like macOS. In Windows, alphaBetaLab can work with the Windows version of miniconda. However, in this case the user will need to use the DOS console instead of bash.
 
 The miniconda installer that was tested here can be downloaded from
-https://repo.anaconda.com/miniconda/Miniconda3-py310_24.1.2-0-Linux-x86_64.sh .
+https://repo.anaconda.com/miniconda/Miniconda3-py39_23.11.0-2-Linux-x86_64.sh .
 
 Once miniconda is installed, for example in /myminiconda, we need to install a few dependencies. We can accomplish this with the command
 
-*$ /myminiconda/bin/conda install -c conda-forge shapely=2.0.1 matplotlib=3.5.3 netcdf4=1.6.0 scipy=1.9.1 cartopy=0.21.1 pandas=1.4.3 fiona=1.8.21 gdal=3.6.0*
+*$ /myminiconda/bin/conda install -c conda-forge shapely=2.0.1 matplotlib=3.5.3 netcdf4=1.6.0 scipy=1.9.1 cartopy=0.21.1 pandas=1.4.3 fiona=1.9.1*
 
 Assuming that we unzipped alphaBetaLab in /home/myuser/src/alphaBetaLab, we can verify that the dependencies are correctly installed with these commands:
 
