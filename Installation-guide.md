@@ -11,7 +11,7 @@ https://repo.anaconda.com/miniconda/Miniconda3-py310_24.1.2-0-Linux-x86_64.sh .
 
 Once miniconda is installed, for example in /myminiconda, we need to install a few dependencies. We can accomplish this with the command
 
-*$ /myminiconda/bin/conda install -c conda-forge shapely=2.0.1 matplotlib=3.5.3 netcdf4=1.6.0 scipy=1.9.1 cartopy=0.21.1*
+*$ /myminiconda/bin/conda install -c conda-forge shapely=2.0.1 matplotlib=3.5.3 netcdf4=1.6.0 scipy=1.9.1 cartopy=0.21.1 pandas=1.4.3 fiona=1.8.21*
 
 Assuming that we unzipped alphaBetaLab in /home/myuser/src/alphaBetaLab, we can verify that the dependencies are correctly installed with these commands:
 
