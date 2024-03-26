@@ -4,8 +4,9 @@ It is possible to download the source code of alphaBetaLab version 1.0.0 form th
 
 To run alphaBetaLab, it is necessary to install it in python3 as a library. The easiest way to accomplish this is using miniconda, a custom installation of python, independent from the one installed in the operating system.
 
-The installation process illustrated below has been tested on Linux Ubuntu and Linux CentOS. It should work in any unix-like OS supported by miniconda, like macOS. In Windows, alphaBetaLab can work with the Windows version of miniconda. However, in this case the user will need to use the DOS console instead of bash.
+The installation process illustrated below has been tested on Linux Ubuntu and Linux CentOS. It should work in any unix-like OS supported by miniconda, like macOS. In Windows, alphaBetaLab can be installed using the very same instructions used here on the Windows Subsystem for Linux (WSL) system.
 
+A suggested way to install alphaBetaLab is via miniconda, a distribution of Python for scientific computing and data science. 
 The miniconda installer that was tested here can be downloaded from
 https://repo.anaconda.com/miniconda/Miniconda3-py39_23.11.0-2-Linux-x86_64.sh .
 
